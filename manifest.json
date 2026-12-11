@@ -1,0 +1,93 @@
+{
+  "version": "1",
+  "files": [
+    {
+      "path": "playbooks/author-a-skill.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/author-a-skill.md"
+    },
+    {
+      "path": "playbooks/bug-fix.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/bug-fix.md"
+    },
+    {
+      "path": "playbooks/feature.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/feature.md"
+    },
+    {
+      "path": "playbooks/investigation.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/investigation.md"
+    },
+    {
+      "path": "playbooks/open-a-pr.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/open-a-pr.md"
+    },
+    {
+      "path": "playbooks/pause-safely.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/pause-safely.md"
+    },
+    {
+      "path": "playbooks/perf-issue.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/perf-issue.md"
+    },
+    {
+      "path": "playbooks/prototype.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/prototype.md"
+    },
+    {
+      "path": "playbooks/refactor.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/refactor.md"
+    },
+    {
+      "path": "playbooks/session-pickup.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/session-pickup.md"
+    },
+    {
+      "path": "playbooks/visual-check.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/playbooks/visual-check.md"
+    },
+    {
+      "path": "principles/boundary-discipline.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/boundary-discipline.md"
+    },
+    {
+      "path": "principles/encode-lessons-in-structure.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/encode-lessons-in-structure.md"
+    },
+    {
+      "path": "principles/explain-the-number.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/explain-the-number.md"
+    },
+    {
+      "path": "principles/fix-root-causes.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/fix-root-causes.md"
+    },
+    {
+      "path": "principles/guard-the-context-window.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/guard-the-context-window.md"
+    },
+    {
+      "path": "principles/laziness-protocol.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/laziness-protocol.md"
+    },
+    {
+      "path": "principles/prove-it-works.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/prove-it-works.md"
+    },
+    {
+      "path": "principles/redesign-from-first-principles.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/redesign-from-first-principles.md"
+    },
+    {
+      "path": "principles/subtract-before-you-add.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/subtract-before-you-add.md"
+    },
+    {
+      "path": "principles/test-behavior-not-implementation.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/test-behavior-not-implementation.md"
+    },
+    {
+      "path": "principles/type-system-discipline.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/type-system-discipline.md"
+    }
+  ]
+}
