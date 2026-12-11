@@ -1,5 +1,5 @@
 {
-  "version": "2",
+  "version": "3",
   "files": [
     {
       "path": "playbooks/author-a-skill.md",
@@ -88,6 +88,46 @@
     {
       "path": "principles/type-system-discipline.md",
       "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/principles/type-system-discipline.md"
+    },
+    {
+      "path": "skills/figure-it-out/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/figure-it-out/SKILL.md"
+    },
+    {
+      "path": "skills/interrogate/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/interrogate/SKILL.md"
+    },
+    {
+      "path": "skills/why/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/why/SKILL.md"
+    },
+    {
+      "path": "skills/how/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/how/SKILL.md"
+    },
+    {
+      "path": "skills/sharpen/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/sharpen/SKILL.md"
+    },
+    {
+      "path": "skills/show-me-your-work/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/show-me-your-work/SKILL.md"
+    },
+    {
+      "path": "skills/architect/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/architect/SKILL.md"
+    },
+    {
+      "path": "skills/first-principles/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/first-principles/SKILL.md"
+    },
+    {
+      "path": "skills/deslop/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/deslop/SKILL.md"
+    },
+    {
+      "path": "skills/tdd/SKILL.md",
+      "url": "https://raw.githubusercontent.com/Cometline/cometline-cstack/main/skills/tdd/SKILL.md"
     }
   ]
 }
